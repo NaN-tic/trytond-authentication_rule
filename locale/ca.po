@@ -1,0 +1,66 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:authentication.rule,action:"
+msgid "Action"
+msgstr "Acció"
+
+msgctxt "field:authentication.rule,client:"
+msgid "Client"
+msgstr "Client"
+
+msgctxt "field:authentication.rule,group:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "field:authentication.rule,ip_address:"
+msgid "IP Address or Network"
+msgstr "Adreça IP o xarxa"
+
+msgctxt "field:authentication.rule,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "field:authentication.rule,user:"
+msgid "User"
+msgstr "Usuari"
+
+msgctxt "help:authentication.rule,ip_address:"
+msgid ""
+"IPv4 or IPv6 IP address or network. Valid values include: 192.168.0.26 or "
+"192.168.0.0/24"
+msgstr ""
+"Adreça IP o xarxa IPv4 o IPv6. Per exemple, 192.168.0.26 o 192.168.0.0/24."
+
+msgctxt "model:authentication.rule,string:"
+msgid "Authentication Rule"
+msgstr "Regla d'autenticació"
+
+msgctxt "model:ir.action,name:act_authentication_rule_form"
+msgid "Authentication Rules"
+msgstr "Regles d'autenticació"
+
+msgctxt "model:ir.model.button,string:login_attempt_allow_button"
+msgid "Allow"
+msgstr "Permet"
+
+msgctxt "model:ir.ui.menu,name:menu_authentication_rule"
+msgid "Authentication Rules"
+msgstr "Regles d'autenticació"
+
+msgctxt "selection:authentication.rule,action:"
+msgid "Allow"
+msgstr "Permet"
+
+msgctxt "selection:authentication.rule,action:"
+msgid "Deny"
+msgstr "Denega"
+
+msgctxt "view:authentication.rule:"
+msgid "Action"
+msgstr "Acció"
+
+msgctxt "view:authentication.rule:"
+msgid "Matching"
+msgstr "Coincidència"
